@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block title %}Home - Student Management System{% endblock %}
+
+{% block content %}
+<div class="jumbotron text-center">
+    <h1 class="display-4">Welcome to the Student Management System</h1>
+    <p class="lead">Your all-in-one platform for managing student records, academics, and communication.</p>
+    <hr class="my-4">
+    <p>Streamline your institution’s operations with ease and efficiency.</p>
+    <a class="btn btn-primary btn-lg" href="{% url 'contact' %}" role="button">Contact Us</a>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4">
+        <h3>Student Records</h3>
+        <p>Maintain accurate and up-to-date student profiles, academic history, and personal information.</p>
+    </div>
+    <div class="col-md-4">
+        <h3>Course Management</h3>
+        <p>Organize courses, schedules, and enrollment with intuitive tools for faculty and students.</p>
+    </div>
+    <div class="col-md-4">
+        <h3>Performance Tracking</h3>
+        <p>Monitor grades, attendance, and progress reports to support student success.</p>
+    </div>
+</div>
+{% endblock %}

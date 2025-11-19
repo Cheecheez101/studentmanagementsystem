@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{%block title%}Student Management System{%endblock%}</title>
+    <link rel="stylesheet" href="{% static 'bootstrap/css/bootstrap.min.css' %}">
+</head>
+<body>  
+<main>  
+    <ul class="nav justify-content-center">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="{%url 'home'%}">Home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{%url 'contact'%}">Contact</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="{%url 'about'%}">About</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+  </li>
+</ul>
+    </main>
+    
+    {%block content%}
+    {%endblock%}   
+    <footer class="bg-success text-center text-white py-3 mt-aouto">
+        &copy; 2024 Student Management System. All rights reserved.
+    </footer>
+    <scrpt src="{% static 'bootstrap/js/bootstrap.min.js' %}"></script>
+
+    </html>
